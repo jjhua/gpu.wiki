@@ -8,6 +8,8 @@
  
  [CUDA编程接口：多设备系统详细解析](http://blog.sina.com.cn/s/blog_e2c230e20102vsai.html)
 
+ [CUDA学习日志](http://blog.csdn.net/linj_m/article/details/41314763)
+
 多个GPU卡
 
 　Runtime API：cudaGetDeviceCount() 和 cudaGetDeviceProperties() 提供了遍历硬件设备，得到某个设备性能参数的功能。
