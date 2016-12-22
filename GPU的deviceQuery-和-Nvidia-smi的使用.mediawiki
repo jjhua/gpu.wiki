@@ -72,7 +72,10 @@ fprintf(deviceProperties, "Number of multiprocessors: %d\n", devProp.multiProces
 fprintf(deviceProperties, "Kernel execution timeout: %s\n",
 devProp.kernelExecTimeoutEnabled ? "Yes" : "No"));     
 fclose(deviceProperties);
-}<br>And the result is as follows:Major revision number: 2
+}
+
+
+And the result is as follows:Major revision number: 2
 Minor revision number: 0
 Name: Tesla C2075
 Total global memory: 1341849600
@@ -93,7 +96,7 @@ Texture alignment: 512
 Concurrent copy and execution: Yes
 Number of multiprocessors: 14
 Kernel execution timeout: No
-　　
+
 
  
 高山仰止，景行行止。虽不能至，然心向往之。
