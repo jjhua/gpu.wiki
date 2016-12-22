@@ -1,6 +1,6 @@
-GPU的deviceQuery 和 Nvidia-smi的使用
+[GPU的deviceQuery 和 Nvidia-smi的使用](http://www.cnblogs.com/xingzifei/p/5183644.html)
 
-http://www.cnblogs.com/xingzifei/p/5183644.html
+from http://www.cnblogs.com/xingzifei/p/5183644.html
 
 1.deviceQuery 非常重要，对于编程中遇到的block\grid设置，memory hierarchy 的使用 具有指导意义。
 
